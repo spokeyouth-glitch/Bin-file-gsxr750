@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xdf version="1.0">
+  <strategy>
+    <name>Suzuki GSX-R750 ECU - 32920-30G20 (Full Calibration Map)</name>
+    <version>D432SE20</version>
+    <author>Vibe Code - Deep Analysis</author>
+    <date>2025</date>
+    <units>
+      <unit type="RPM">RPM</unit>
+      <unit type="TP">%</unit>
+      <unit type="MAP">kPa</unit>
+      <unit type="GEAR">gear</unit>
+    </units>
+  </strategy>
+  <header>
+    <filename>32920-30G20_1.bin</filename>
+    <size>262144</size>
+    <origin>0x00000000</origin>
+    <unchecked>1</unchecked>
+    <checksum>
+      <address>0x3FFF8</address>
+      <type>16</type>
+      <algorithm>sum8</algorithm>
+    </checksum>
+  </header>
+  <data>
+    <!-- Structure @ 0x28800 (type=2a0d0800) -->
+    <table type="2D" name="Per-Gear Table #1" storageType="uint16" endian="big" address="0x33d5e" rows="8" cols="13" scale="1" format="0">
+      <description>Structure at 0x28800. X-axis @0x33d34 (13 vals), Y-axis @0x33d4e (8 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x33d34" elements="13" scale="1" format="0">
+        <values>55,56,57,58,59,60,61,62,64,66,68,70,72</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x33d4e" elements="8" scale="1" format="0">
+        <values>6,8,10,12,14,16,18,20</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28814 (type=2a0d0800) -->
+    <table type="2D" name="Per-Gear Table #2" storageType="uint16" endian="big" address="0x33e58" rows="8" cols="13" scale="1" format="0">
+      <description>Structure at 0x28814. X-axis @0x33e2e (13 vals), Y-axis @0x33e48 (8 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x33e2e" elements="13" scale="1" format="0">
+        <values>55,56,57,58,59,60,61,62,64,66,68,70,72</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x33e48" elements="8" scale="1" format="0">
+        <values>6,8,10,12,14,16,18,20</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28828 (type=2a0d0800) -->
+    <table type="2D" name="Per-Gear Table #3" storageType="uint16" endian="big" address="0x33f52" rows="8" cols="13" scale="1" format="0">
+      <description>Structure at 0x28828. X-axis @0x33f28 (13 vals), Y-axis @0x33f42 (8 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x33f28" elements="13" scale="1" format="0">
+        <values>55,56,57,58,59,60,61,62,64,66,68,70,72</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x33f42" elements="8" scale="1" format="0">
+        <values>6,8,10,12,14,16,18,20</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x2883c (type=2a0d0800) -->
+    <table type="2D" name="Per-Gear Table #4" storageType="uint16" endian="big" address="0x3404c" rows="8" cols="13" scale="1" format="0">
+      <description>Structure at 0x2883c. X-axis @0x34022 (13 vals), Y-axis @0x3403c (8 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x34022" elements="13" scale="1" format="0">
+        <values>55,56,57,58,59,60,61,62,64,66,68,70,72</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x3403c" elements="8" scale="1" format="0">
+        <values>6,8,10,12,14,16,18,20</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28850 (type=2a153200) -->
+    <table type="2D" name="Main Fuel Map #5" storageType="uint16" endian="big" address="0x341aa" rows="50" cols="21" scale="1" format="0">
+      <description>Structure at 0x28850. X-axis @0x3411c (21 vals), Y-axis @0x34146 (50 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x3411c" elements="21" scale="1" format="0">
+        <values>43633,104,88,72,68,64,60,56,52,48,44,40,36,32,24,20,16,12,8,4,0</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x34146" elements="50" scale="1" format="0">
+        <values>8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116,120,124,128,132,136,140,144,148,152,156,160</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28864 (type=2a153200) -->
+    <table type="2D" name="Main Fuel Map #6" storageType="uint16" endian="big" address="0x34a6c" rows="50" cols="21" scale="1" format="0">
+      <description>Structure at 0x28864. X-axis @0x349de (21 vals), Y-axis @0x34a08 (50 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x349de" elements="21" scale="1" format="0">
+        <values>43633,104,88,72,68,64,60,56,52,48,44,40,36,32,24,20,16,12,8,4,0</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x34a08" elements="50" scale="1" format="0">
+        <values>8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116,120,124,128,132,136,140,144,148,152,156,160</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28878 (type=2a153200) -->
+    <table type="2D" name="Main Fuel Map #7" storageType="uint16" endian="big" address="0x3532e" rows="50" cols="21" scale="1" format="0">
+      <description>Structure at 0x28878. X-axis @0x352a0 (21 vals), Y-axis @0x352ca (50 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x352a0" elements="21" scale="1" format="0">
+        <values>43633,104,88,72,68,64,60,56,52,48,44,40,36,32,24,20,16,12,8,4,0</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x352ca" elements="50" scale="1" format="0">
+        <values>8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116,120,124,128,132,136,140,144,148,152,156,160</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x2888c (type=2a153200) -->
+    <table type="2D" name="Main Fuel Map #8" storageType="uint16" endian="big" address="0x35bf0" rows="50" cols="21" scale="1" format="0">
+      <description>Structure at 0x2888c. X-axis @0x35b62 (21 vals), Y-axis @0x35b8c (50 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x35b62" elements="21" scale="1" format="0">
+        <values>43633,104,88,72,68,64,60,56,52,48,44,40,36,32,24,20,16,12,8,4,0</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x35b8c" elements="50" scale="1" format="0">
+        <values>8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116,120,124,128,132,136,140,144,148,152,156,160</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x288a0 (type=2a173200) -->
+    <table type="2D" name="Main Ignition Map #9" storageType="uint16" endian="big" address="0x364b6" rows="50" cols="23" scale="1" format="0">
+      <description>Structure at 0x288a0. X-axis @0x36424 (23 vals), Y-axis @0x36452 (50 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x36424" elements="23" scale="1" format="0">
+        <values>55,56,57,58,59,60,61,62,64,66,68,70,72,80,88,96,104,120,136,152,168,200,232</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x36452" elements="50" scale="1" format="0">
+        <values>8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116,120,124,128,132,136,140,144,148,152,156,160</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x288b4 (type=2a173200) -->
+    <table type="2D" name="Main Ignition Map #10" storageType="uint16" endian="big" address="0x36e44" rows="50" cols="23" scale="1" format="0">
+      <description>Structure at 0x288b4. X-axis @0x36db2 (23 vals), Y-axis @0x36de0 (50 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x36db2" elements="23" scale="1" format="0">
+        <values>55,56,57,58,59,60,61,62,64,66,68,70,72,80,88,96,104,120,136,152,168,200,232</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x36de0" elements="50" scale="1" format="0">
+        <values>8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116,120,124,128,132,136,140,144,148,152,156,160</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x288c8 (type=2a173200) -->
+    <table type="2D" name="Main Ignition Map #11" storageType="uint16" endian="big" address="0x377d2" rows="50" cols="23" scale="1" format="0">
+      <description>Structure at 0x288c8. X-axis @0x37740 (23 vals), Y-axis @0x3776e (50 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x37740" elements="23" scale="1" format="0">
+        <values>55,56,57,58,59,60,61,62,64,66,68,70,72,80,88,96,104,120,136,152,168,200,232</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x3776e" elements="50" scale="1" format="0">
+        <values>8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116,120,124,128,132,136,140,144,148,152,156,160</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x288dc (type=2a173200) -->
+    <table type="2D" name="Main Ignition Map #12" storageType="uint16" endian="big" address="0x38160" rows="50" cols="23" scale="1" format="0">
+      <description>Structure at 0x288dc. X-axis @0x380ce (23 vals), Y-axis @0x380fc (50 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x380ce" elements="23" scale="1" format="0">
+        <values>55,56,57,58,59,60,61,62,64,66,68,70,72,80,88,96,104,120,136,152,168,200,232</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x380fc" elements="50" scale="1" format="0">
+        <values>8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116,120,124,128,132,136,140,144,148,152,156,160</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x288f0 (type=2a0f0800) -->
+    <table type="2D" name="Decel Table #13" storageType="uint16" endian="big" address="0x38a8a" rows="8" cols="15" scale="1" format="0">
+      <description>Structure at 0x288f0. X-axis @0x38a5c (15 vals), Y-axis @0x38a7a (8 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x38a5c" elements="15" scale="1" format="0">
+        <values>72,68,64,60,56,52,48,44,40,36,32,24,20,16,12</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x38a7a" elements="8" scale="1" format="0">
+        <values>6,8,10,12,14,16,18,20</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28904 (type=2a0f0800) -->
+    <table type="2D" name="Decel Table #14" storageType="uint16" endian="big" address="0x38ba8" rows="8" cols="15" scale="1" format="0">
+      <description>Structure at 0x28904. X-axis @0x38b7a (15 vals), Y-axis @0x38b98 (8 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x38b7a" elements="15" scale="1" format="0">
+        <values>72,68,64,60,56,52,48,44,40,36,32,24,20,16,12</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x38b98" elements="8" scale="1" format="0">
+        <values>6,8,10,12,14,16,18,20</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28918 (type=2a0f0800) -->
+    <table type="2D" name="Decel Table #15" storageType="uint16" endian="big" address="0x38cc6" rows="8" cols="15" scale="1" format="0">
+      <description>Structure at 0x28918. X-axis @0x38c98 (15 vals), Y-axis @0x38cb6 (8 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x38c98" elements="15" scale="1" format="0">
+        <values>72,68,64,60,56,52,48,44,40,36,32,24,20,16,12</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x38cb6" elements="8" scale="1" format="0">
+        <values>6,8,10,12,14,16,18,20</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x2892c (type=2a0f0800) -->
+    <table type="2D" name="Decel Table #16" storageType="uint16" endian="big" address="0x38de4" rows="8" cols="15" scale="1" format="0">
+      <description>Structure at 0x2892c. X-axis @0x38db6 (15 vals), Y-axis @0x38dd4 (8 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x38db6" elements="15" scale="1" format="0">
+        <values>72,68,64,60,56,52,48,44,40,36,32,24,20,16,12</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x38dd4" elements="8" scale="1" format="0">
+        <values>6,8,10,12,14,16,18,20</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28940 (type=2a0d0800) -->
+    <table type="2D" name="Per-Gear Table #17" storageType="uint16" endian="big" address="0x38efe" rows="8" cols="13" scale="1" format="0">
+      <description>Structure at 0x28940. X-axis @0x38ed4 (13 vals), Y-axis @0x38eee (8 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x38ed4" elements="13" scale="1" format="0">
+        <values>55,56,57,58,59,60,61,62,64,66,68,70,72</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x38eee" elements="8" scale="1" format="0">
+        <values>6,8,10,12,14,16,18,20</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28954 (type=2a0d0800) -->
+    <table type="2D" name="Per-Gear Table #18" storageType="uint16" endian="big" address="0x38ff8" rows="8" cols="13" scale="1" format="0">
+      <description>Structure at 0x28954. X-axis @0x38fce (13 vals), Y-axis @0x38fe8 (8 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x38fce" elements="13" scale="1" format="0">
+        <values>55,56,57,58,59,60,61,62,64,66,68,70,72</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x38fe8" elements="8" scale="1" format="0">
+        <values>6,8,10,12,14,16,18,20</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28968 (type=2a0d0800) -->
+    <table type="2D" name="Per-Gear Table #19" storageType="uint16" endian="big" address="0x390f2" rows="8" cols="13" scale="1" format="0">
+      <description>Structure at 0x28968. X-axis @0x390c8 (13 vals), Y-axis @0x390e2 (8 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x390c8" elements="13" scale="1" format="0">
+        <values>55,56,57,58,59,60,61,62,64,66,68,70,72</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x390e2" elements="8" scale="1" format="0">
+        <values>6,8,10,12,14,16,18,20</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x2897c (type=2a0d0800) -->
+    <table type="2D" name="Per-Gear Table #20" storageType="uint16" endian="big" address="0x391ec" rows="8" cols="13" scale="1" format="0">
+      <description>Structure at 0x2897c. X-axis @0x391c2 (13 vals), Y-axis @0x391dc (8 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x391c2" elements="13" scale="1" format="0">
+        <values>55,56,57,58,59,60,61,62,64,66,68,70,72</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x391dc" elements="8" scale="1" format="0">
+        <values>6,8,10,12,14,16,18,20</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28990 (type=29061700) -->
+    <table type="2D" name="Special Table #21" storageType="uint16" endian="big" address="0x392f6" rows="23" cols="6" scale="1" format="0">
+      <description>Structure at 0x28990. X-axis @0x392bc (6 vals), Y-axis @0x392c8 (23 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x392bc" elements="6" scale="1" format="0">
+        <values>56,88,120,152,184,216</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x392c8" elements="23" scale="1" format="0">
+        <values>12,16,20,24,28,32,36,44,52,60,68,76,84,92,100,108,116,124,132,140,148,156,164</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x289b4 (type=19170900) -->
+    <table type="2D" name="Config Flags #22" storageType="uint16" endian="big" address="0x393bb" rows="4" cols="23" scale="1" format="0">
+      <description>Structure at 0x289b4. X-axis @0x39384 (23 vals), Y-axis @0x393b2 (4 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x39384" elements="23" scale="1" format="0">
+        <values>55,56,57,58,59,60,61,62,64,66,68,70,72,80,88,96,104,120,136,152,168,200,232</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x393b2" elements="4" scale="1" format="0">
+        <values>8192,24640,41088,57536</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x289c8 (type=19170900) -->
+    <table type="2D" name="Config Flags #23" storageType="uint16" endian="big" address="0x394c1" rows="4" cols="23" scale="1" format="0">
+      <description>Structure at 0x289c8. X-axis @0x3948a (23 vals), Y-axis @0x394b8 (4 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x3948a" elements="23" scale="1" format="0">
+        <values>55,56,57,58,59,60,61,62,64,66,68,70,72,80,88,96,104,120,136,152,168,200,232</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x394b8" elements="4" scale="1" format="0">
+        <values>8192,24640,41088,57536</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x289dc (type=290a0d00) -->
+    <table type="2D" name="Config Table #24" storageType="uint16" endian="big" address="0x395be" rows="13" cols="10" scale="1" format="0">
+      <description>Structure at 0x289dc. X-axis @0x39590 (10 vals), Y-axis @0x395a4 (13 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x39590" elements="10" scale="1" format="0">
+        <values>55,56,58,60,62,72,88,104,136,168</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x395a4" elements="13" scale="1" format="0">
+        <values>16,24,32,40,48,56,64,72,80,88,96,104,112</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x289f0 (type=29041900) -->
+    <table type="2D" name="Cylinder Trim #25" storageType="uint16" endian="big" address="0x3992a" rows="25" cols="4" scale="1" format="0">
+      <description>Structure at 0x289f0. X-axis @0x398f0 (4 vals), Y-axis @0x398f8 (25 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x398f0" elements="4" scale="1" format="0">
+        <values>68,80,104,152</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x398f8" elements="25" scale="1" format="0">
+        <values>20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28a04 (type=29041900) -->
+    <table type="2D" name="Cylinder Trim #26" storageType="uint16" endian="big" address="0x399c8" rows="25" cols="4" scale="1" format="0">
+      <description>Structure at 0x28a04. X-axis @0x3998e (4 vals), Y-axis @0x39996 (25 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x3998e" elements="4" scale="1" format="0">
+        <values>68,80,104,152</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x39996" elements="25" scale="1" format="0">
+        <values>20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28a18 (type=29041900) -->
+    <table type="2D" name="Cylinder Trim #27" storageType="uint16" endian="big" address="0x39a66" rows="25" cols="4" scale="1" format="0">
+      <description>Structure at 0x28a18. X-axis @0x39a2c (4 vals), Y-axis @0x39a34 (25 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x39a2c" elements="4" scale="1" format="0">
+        <values>68,80,104,152</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x39a34" elements="25" scale="1" format="0">
+        <values>20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28a2c (type=29041900) -->
+    <table type="2D" name="Cylinder Trim #28" storageType="uint16" endian="big" address="0x39b04" rows="25" cols="4" scale="1" format="0">
+      <description>Structure at 0x28a2c. X-axis @0x39aca (4 vals), Y-axis @0x39ad2 (25 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x39aca" elements="4" scale="1" format="0">
+        <values>68,80,104,152</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x39ad2" elements="25" scale="1" format="0">
+        <values>20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28a40 (type=29041900) -->
+    <table type="2D" name="Cylinder Trim #29" storageType="uint16" endian="big" address="0x39ba2" rows="25" cols="4" scale="1" format="0">
+      <description>Structure at 0x28a40. X-axis @0x39b68 (4 vals), Y-axis @0x39b70 (25 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x39b68" elements="4" scale="1" format="0">
+        <values>68,80,104,152</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x39b70" elements="25" scale="1" format="0">
+        <values>20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28a54 (type=29041900) -->
+    <table type="2D" name="Cylinder Trim #30" storageType="uint16" endian="big" address="0x39c40" rows="25" cols="4" scale="1" format="0">
+      <description>Structure at 0x28a54. X-axis @0x39c06 (4 vals), Y-axis @0x39c0e (25 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x39c06" elements="4" scale="1" format="0">
+        <values>68,80,104,152</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x39c0e" elements="25" scale="1" format="0">
+        <values>20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28a68 (type=29041900) -->
+    <table type="2D" name="Cylinder Trim #31" storageType="uint16" endian="big" address="0x39cde" rows="25" cols="4" scale="1" format="0">
+      <description>Structure at 0x28a68. X-axis @0x39ca4 (4 vals), Y-axis @0x39cac (25 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x39ca4" elements="4" scale="1" format="0">
+        <values>68,80,104,152</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x39cac" elements="25" scale="1" format="0">
+        <values>20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28a7c (type=29041900) -->
+    <table type="2D" name="Cylinder Trim #32" storageType="uint16" endian="big" address="0x39d7c" rows="25" cols="4" scale="1" format="0">
+      <description>Structure at 0x28a7c. X-axis @0x39d42 (4 vals), Y-axis @0x39d4a (25 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x39d42" elements="4" scale="1" format="0">
+        <values>68,80,104,152</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x39d4a" elements="25" scale="1" format="0">
+        <values>20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28a90 (type=29041900) -->
+    <table type="2D" name="Cylinder Trim #33" storageType="uint16" endian="big" address="0x39e1a" rows="25" cols="4" scale="1" format="0">
+      <description>Structure at 0x28a90. X-axis @0x39de0 (4 vals), Y-axis @0x39de8 (25 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x39de0" elements="4" scale="1" format="0">
+        <values>68,80,104,152</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x39de8" elements="25" scale="1" format="0">
+        <values>20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28aa4 (type=29041900) -->
+    <table type="2D" name="Cylinder Trim #34" storageType="uint16" endian="big" address="0x39eb8" rows="25" cols="4" scale="1" format="0">
+      <description>Structure at 0x28aa4. X-axis @0x39e7e (4 vals), Y-axis @0x39e86 (25 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x39e7e" elements="4" scale="1" format="0">
+        <values>68,80,104,152</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x39e86" elements="25" scale="1" format="0">
+        <values>20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28ab8 (type=29041900) -->
+    <table type="2D" name="Cylinder Trim #35" storageType="uint16" endian="big" address="0x39f56" rows="25" cols="4" scale="1" format="0">
+      <description>Structure at 0x28ab8. X-axis @0x39f1c (4 vals), Y-axis @0x39f24 (25 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x39f1c" elements="4" scale="1" format="0">
+        <values>68,80,104,152</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x39f24" elements="25" scale="1" format="0">
+        <values>20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28acc (type=29041900) -->
+    <table type="2D" name="Cylinder Trim #36" storageType="uint16" endian="big" address="0x39ff4" rows="25" cols="4" scale="1" format="0">
+      <description>Structure at 0x28acc. X-axis @0x39fba (4 vals), Y-axis @0x39fc2 (25 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x39fba" elements="4" scale="1" format="0">
+        <values>68,80,104,152</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x39fc2" elements="25" scale="1" format="0">
+        <values>20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,32897,130,132</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28ae0 (type=29041900) -->
+    <table type="2D" name="Cylinder Trim #37" storageType="uint16" endian="big" address="0x3a092" rows="25" cols="4" scale="1" format="0">
+      <description>Structure at 0x28ae0. X-axis @0x3a058 (4 vals), Y-axis @0x3a060 (25 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x3a058" elements="4" scale="1" format="0">
+        <values>68,80,104,152</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x3a060" elements="25" scale="1" format="0">
+        <values>20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28af4 (type=29041900) -->
+    <table type="2D" name="Cylinder Trim #38" storageType="uint16" endian="big" address="0x3a130" rows="25" cols="4" scale="1" format="0">
+      <description>Structure at 0x28af4. X-axis @0x3a0f6 (4 vals), Y-axis @0x3a0fe (25 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x3a0f6" elements="4" scale="1" format="0">
+        <values>68,80,104,152</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x3a0fe" elements="25" scale="1" format="0">
+        <values>20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28b08 (type=29041900) -->
+    <table type="2D" name="Cylinder Trim #39" storageType="uint16" endian="big" address="0x3a1ce" rows="25" cols="4" scale="1" format="0">
+      <description>Structure at 0x28b08. X-axis @0x3a194 (4 vals), Y-axis @0x3a19c (25 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x3a194" elements="4" scale="1" format="0">
+        <values>68,80,104,152</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x3a19c" elements="25" scale="1" format="0">
+        <values>20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,32897,130,132</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28b1c (type=29041900) -->
+    <table type="2D" name="Cylinder Trim #40" storageType="uint16" endian="big" address="0x3a26c" rows="25" cols="4" scale="1" format="0">
+      <description>Structure at 0x28b1c. X-axis @0x3a232 (4 vals), Y-axis @0x3a23a (25 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x3a232" elements="4" scale="1" format="0">
+        <values>68,80,104,152</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x3a23a" elements="25" scale="1" format="0">
+        <values>20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28b30 (type=29041900) -->
+    <table type="2D" name="Cylinder Trim #41" storageType="uint16" endian="big" address="0x3a30a" rows="25" cols="4" scale="1" format="0">
+      <description>Structure at 0x28b30. X-axis @0x3a2d0 (4 vals), Y-axis @0x3a2d8 (25 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x3a2d0" elements="4" scale="1" format="0">
+        <values>68,80,104,152</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x3a2d8" elements="25" scale="1" format="0">
+        <values>20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116</values>
+      </yaxis>
+    </table>
+
+    <!-- Structure @ 0x28b44 (type=29041900) -->
+    <table type="2D" name="Cylinder Trim #42" storageType="uint16" endian="big" address="0x3a3a8" rows="25" cols="4" scale="1" format="0">
+      <description>Structure at 0x28b44. X-axis @0x3a36e (4 vals), Y-axis @0x3a376 (25 vals).</description>
+      <xaxis name="X Axis" storageType="uint16" endian="little" address="0x3a36e" elements="4" scale="1" format="0">
+        <values>68,80,104,152</values>
+      </xaxis>
+      <yaxis name="Y Axis" storageType="uint16" endian="little" address="0x3a376" elements="25" scale="1" format="0">
+        <values>20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116</values>
+      </yaxis>
+    </table>
+
+  </data>
+</xdf>
